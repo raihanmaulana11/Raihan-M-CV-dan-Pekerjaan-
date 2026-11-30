@@ -28,24 +28,26 @@
             position: fixed;
             top: 20px;
             right: 20px;
+            z-index: 9999;
             width: 40px;
             height: 40px;
             background: rgba(255,255,255,0.1);
-            border: 1px solid rgba(255,255,255,0.2);
-            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 8px;
             color: white;
-            font-size: 25px;
+            font-size: 28px;
             text-decoration: none;
             display: flex;
             justify-content: center;
             align-items: center;
-            transition: 0.3s;
             cursor: pointer;
         }
 
-        .close-btn:hover {
-            background: #ef4444;
-            transform: scale(1.08);
+        .close-btn:hover,
+        .close-btn:active {
+            background: rgba(255,255,255,0.1);
+            transform: none;
+            color: white;
         }
 
         .container {
@@ -155,7 +157,9 @@
 <body>
 
     <!-- TOMBOL CLOSE -->
-    <a href="javascript:history.back()" class="close-btn" title="Kembali">×</a>
+    <a href="javascript:history.back()" class="close-btn" title="Kembali">
+        ×
+    </a>
 
     <div class="container">
 
